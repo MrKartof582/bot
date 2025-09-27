@@ -1,0 +1,41 @@
+# This file contains free Microsoft Free accounts
+# Each line should contain one account in the format: email:password
+# Example:
+# example@email.com:password123
+# user@domain.com:mypass456
+
+bogar1523@hotmail.com:Chopan1523$
+lucasalvesvmk@outlook.com:@7Jqdwyeaa
+joes_ldy@hotmail.com:Dmtimes03!
+tisales@hotmail.com:Potengi1905
+edu_merca@hotmail.com:BirPin2..
+leggjim@hotmail.com:Golfgolf1@
+nicolebonilla91@hotmail.com:Switchfoot1991
+nanita1986@hotmail.es:Topotamadre1986!!
+isabellabonvie@outlook.com:Mlj116520!
+jim7873@outlook.com:Ca$pian123
+samerko@msn.com:Thetennis09!
+bogerdin@hotmail.com:Bajen0298@
+michael_bullock@hotmail.com:Blanket1?
+pekinata27@outlook.fr:Caca2727***
+personalbaby@hotmail.com:015855gRJ@@
+luizorlandine@hotmail.com:Lhom2007@@@
+annereisb@hotmail.com:Alokameucu1@@@
+heajunior@hotmail.com:Hea270804@
+icewaing@hotmail.com:Ice98270592@
+phoenix61015@hotmail.com:Allen1194
+jacky_chua999@hotmail.com:K6w7mi6n
+juanjoseradio@hotmail.com:Gregorio2012
+luizarmando94@hotmail.com:A9l2m1s6d$@
+charlotte.goddard99@outlook.com:@Winnie99
+ericpettit@live.com:Cre8tive!
+pabloski2010@hotmail.com:Gopar1983@
+bushaa222@hotmail.com:Koryemh5@
+drika-igor@hotmail.com:Igor2605,
+rodrigociceropqdt@hotmail.com:Rd26281700$
+carloslopez1279@hotmail.com:America1279$
+alexander4774@hotmail.com:Alex1002,
+gilwel32@hotmail.com:Zuleima32,
+karenalcalarodriguez@hotmail.com:Sebitas141617
+iamula1216@hotmail.com:Adam110166
+mahmut-celik-33@hotmail.com:Uykucu42.

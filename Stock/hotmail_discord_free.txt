@@ -1,0 +1,31 @@
+# This file contains free Hotmail Discord Free accounts
+# Each line should contain one account in the format: email:password
+# Example:
+# example@email.com:password123
+# user@domain.com:mypass456
+
+joslanmp100@hotmail.com:Joslan13579
+biagioadagio@outlook.com:Neffabit1995
+acebanoperezcaceres@hotmail.com:ValhondoAcebo30@
+halitefe1998@hotmail.com:slangstreet78
+greg-1@live.fr:Florentin@62
+francaaraujo@hotmail.com:Franca1979
+luiz_tavares2008@hotmail.com:20304050.Luiz
+fbasile@hotmail.it:Erminia01!
+ohachurex@outlook.com:powert13
+stuart_005@hotmail.com:Amoamimama100!
+anabola@live.se:Vintergatan123
+anormal_junt110@hotmail.com:Anormal110
+ecrenfatma@hotmail.com:150615080aA
+nicolebonilla91@hotmail.com:Switchfoot1991
+leniotibia20@hotmail.com:11Silva.
+jrc332@hotmail.com:Facebook.1976
+watmas@outlook.com:Aa032593268
+diego_quintana01@hotmail.com:diego271179
+leo80400@hotmail.fr:Leomams07..
+royhan88@hotmail.com:5535158Hl!
+yu0923bmy@outlook.com:Zhubei050523!@
+marieledouxdu62@hotmail.fr:Chipie_123
+susiesmedley@hotmail.co.uk:Dolphin@1982
+ana26luisa5@hotmail.com:Aaron2005
+nelsondavid_1303@hotmail.com:lulu0321

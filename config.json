@@ -1,0 +1,63 @@
+{
+    "token": "",
+    "guild-id": 1413617813880438999,
+    "stock-command-silent": false,
+    "remove-capture-from-stock": true,
+    "commands-give-cooldown": true,
+    "gen-channels": [
+        1414875329499107358
+    ],
+    "premium-gen-channels": [
+        1414875332346904596
+    ],
+    "gen-logs-channel": 1414875384302010460,
+    "admin-roles": [
+        1414875154814734426,
+        1416544550985404508
+    ],
+    "default_cooldown": 0,
+    "roles": [
+        {
+            "id": 1416151743854547144,
+            "name": "Free Access",
+            "description": "Access to free stock only",
+            "emoji": "\ud83e\uddea",
+            "free-cooldown": 300,
+            "premium-cooldown": 0,
+            "gen-access": [
+                "free"
+            ]
+        },
+        {
+            "id": 1414875170287652935,
+            "name": "Premium Access", 
+            "description": "Access to both free and premium stock",
+            "emoji": "\ud83d\udc8e",
+            "free-cooldown": 300,
+            "premium-cooldown": 120,
+            "gen-access": [
+                "all"
+            ]
+        }
+    ],
+    "_comment0": "DON'T CHANGE THESE",
+    "subscription-stages": [
+        "Free",
+        "Premium"
+    ],
+    "messages": {
+        "altsent": "Thank you for using **NetherGen Bot**",
+        "footer-msg": ""
+    },
+    "generate-settings": {
+        "gif-img-url": "https://media1.tenor.com/m/tM-b_68cljEAAAAd/playboi-carti-carti.gif"
+    },
+    "colors": {
+        "error": 16713025,
+        "success": 1288807,
+        "stock": 7229605
+    },
+    "_comment1": "Size for uploading stock. Default: 2097152 == 2mb",
+    "maximum-file-size": 2097152,
+    "private-command-prefix": "$"
+}

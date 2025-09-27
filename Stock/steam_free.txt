@@ -1,0 +1,7 @@
+# This file contains free Steam Free accounts
+# Each line should contain one account in the format: email:password
+# Example:
+# example@email.com:password123
+# user@domain.com:mypass456
+
+FrightenedTidyTermite:Uglyface76

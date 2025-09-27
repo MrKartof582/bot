@@ -1,0 +1,6 @@
+# This file contains free Hotamils Premium accounts
+# Each line should contain one account in the format: email:password
+# Example:
+# example@email.com:password123
+# user@domain.com:mypass456
+
